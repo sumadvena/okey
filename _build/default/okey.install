@@ -1,0 +1,8 @@
+lib: [
+  "_build/install/default/lib/okey/META"
+  "_build/install/default/lib/okey/dune-package"
+  "_build/install/default/lib/okey/opam"
+]
+bin: [
+  "_build/install/default/bin/okey"
+]
