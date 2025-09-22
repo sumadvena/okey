@@ -1,4 +1,4 @@
-# dune exec okey
+# dune build
 # OCAMLPARAM: unset
 # Shared cache: enabled-except-user-rules
 # Shared cache location: /home/matt/.cache/dune/db
@@ -13,4 +13,7 @@
 #  ; build_dir = In_build_dir "default"
 #  ; instrument_with = []
 #  }
-$ /home/matt/.opam/default/bin/ocamlc.opt -config > /tmp/dune_c0e8a1_output
+$ /home/matt/.opam/default/bin/ocamlc.opt -config > /tmp/dune_2f46a4_output
+$ (cd _build/default && /home/matt/.opam/default/bin/ocamldep.opt -modules -impl bin/main.ml) > _build/default/bin/.main.eobjs/dune__exe__Main.impl.d
+$ (cd _build/default && /home/matt/.opam/default/bin/ocamlopt.opt -w @1..3@5..28@31..39@43@46..47@49..57@61..62@67@69-40 -strict-sequence -strict-formats -short-paths -keep-locs -g -I bin/.main.eobjs/byte -I bin/.main.eobjs/native -I /home/matt/.opam/default/lib/lwd -I /home/matt/.opam/default/lib/nottui -I /home/matt/.opam/default/lib/notty -I /home/matt/.opam/default/lib/seq -I /home/matt/.opam/default/lib/uutf -I lib/.okey.objs/byte -I lib/.okey.objs/native -I lib/.unix.objs/byte -I lib/.unix.objs/native -cmi-file bin/.main.eobjs/byte/dune__exe__Main.cmi -no-alias-deps -opaque -open Dune__exe -o bin/.main.eobjs/native/dune__exe__Main.cmx -c -impl bin/main.ml)
+$ (cd _build/default && /home/matt/.opam/default/bin/ocamlopt.opt -w @1..3@5..28@31..39@43@46..47@49..57@61..62@67@69-40 -strict-sequence -strict-formats -short-paths -keep-locs -g -o bin/main.exe lib/okey.cmxa lib/unix.cmxa /home/matt/.opam/default/lib/lwd/lwd.cmxa /home/matt/.opam/default/lib/uutf/uutf.cmxa /home/matt/.opam/default/lib/notty/notty.cmxa /home/matt/.opam/default/lib/nottui/nottui.cmxa bin/.main.eobjs/native/dune__exe.cmx bin/.main.eobjs/native/dune__exe__Styles.cmx bin/.main.eobjs/native/dune__exe__Main.cmx)

@@ -1,1 +1,1 @@
-bin/main.ml: Arg In_channel Stdlib String Styles
+bin/main.ml: Arg In_channel List Stdlib String Styles

@@ -1,4 +1,4 @@
 (executable
  (public_name okey)
  (name main)
- (libraries okey))
+ (libraries okey unix nottui lwd))

@@ -5,3 +5,9 @@ module Main = Dune__exe__Main
 
 (** @canonical Dune__exe.Styles *)
 module Styles = Dune__exe__Styles
+
+(** @canonical Dune__exe.Utils *)
+module Utils = Dune__exe__Utils
+
+(** @canonical Dune__exe.Words *)
+module Words = Dune__exe__Words

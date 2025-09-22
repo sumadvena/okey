@@ -1,2 +1,6 @@
 (library
  (name okey))
+(library
+ (name styles))
+(library
+ (name unix))
